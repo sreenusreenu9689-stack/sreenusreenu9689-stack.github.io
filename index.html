@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUDION — Cinematic Audio Dramas & Mythological Stories</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, sans-serif; }
+    body { background: #0a0a0d; color: #ffffff; line-height: 1.6; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 24px; background: rgba(15, 15, 20, 0.95);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky; top: 0; z-index: 10;
+    }
+    .logo { font-size: 22px; font-weight: 900; letter-spacing: 2px; color: #e50914; }
+    .logo span { color: #ffffff; }
+    nav a { color: #cccccc; text-decoration: none; margin-left: 18px; font-size: 14px; }
+    nav a:hover { color: #e50914; }
+    .hero {
+      text-align: center; padding: 72px 20px 56px;
+      background: radial-gradient(circle at top, #2b0a10 0%, #0a0a0d 65%);
+    }
+    .badge {
+      display: inline-block; padding: 5px 14px; border-radius: 20px;
+      background: rgba(255, 179, 0, 0.14); color: #ffb300;
+      font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 36px; font-weight: 800; margin-bottom: 14px; line-height: 1.25; }
+    .hero p { max-width: 600px; margin: 0 auto 28px; color: #b5b5c0; font-size: 16px; }
+    .btn {
+      display: inline-block; padding: 14px 28px; border-radius: 12px;
+      background: #e50914; color: #ffffff; font-weight: 700; text-decoration: none;
+      font-size: 15px; transition: 0.2s;
+    }
+    .btn:hover { background: #ff1e29; }
+    .section { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+    .section h2 { font-size: 22px; margin-bottom: 20px; border-left: 4px solid #e50914; padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .card {
+      background: #14141b; border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h3 { font-size: 17px; color: #ffb300; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: #b5b5c0; }
+    .langs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .lang-pill {
+      background: #181822; border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #ddd;
+    }
+    footer {
+      text-align: center; padding: 30px 20px; margin-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08); color: #888; font-size: 13px;
+    }
+    footer a { color: #e50914; text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AUDI<span>ON</span></div>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">IMMERSIVE AUDIO ENTERTAINMENT</div>
+    <h1>Listen to Epic Audio Dramas & Mythological Thrillers</h1>
+    <p>
+      Experience cinema-grade voice acting, powerful background scores, and gripping serialized
+      stories in Telugu, Hindi, English, and major Indian languages.
+    </p>
+    <a class="btn" href="#featured">Explore Originals</a>
+  </section>
+
+  <section class="section" id="featured">
+    <h2>Featured AUDION Originals</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>అజేయుడు (AJEYUDU)</h3>
+        <p>Supernatural Mythological Thriller • An immortal warrior's secret collides with the modern world.</p>
+      </div>
+      <div class="card">
+        <h3>కాలచక్రం (KALACHAKRAM)</h3>
+        <p>Supernatural Mystery • A gripping multi-episode saga of destiny, time, and ancient curses.</p>
+      </div>
+      <div class="card">
+        <h3>Binge Pass & Free Rewards</h3>
+        <p>Unlock episodes with free daily coins, short rewarded ads, or go unlimited & ad-free with Binge Pass.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Available Languages</h2>
+    <div class="langs">
+      <span class="lang-pill">తెలుగు (Telugu)</span>
+      <span class="lang-pill">हिन्दी (Hindi)</span>
+      <span class="lang-pill">English</span>
+      <span class="lang-pill">தமிழ் (Tamil)</span>
+      <span class="lang-pill">ಕನ್ನಡ (Kannada)</span>
+      <span class="lang-pill">മലയാളം (Malayalam)</span>
+      <span class="lang-pill">मराठी (Marathi)</span>
+      <span class="lang-pill">বাংলা (Bengali)</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 AUDION. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+      <a href="privacy.html">Privacy Policy</a> |
+      <a href="terms.html">Terms of Use</a> |
+      <a href="mailto:support@audionapp.in">support@audionapp.in</a>
+    </p>
+  </footer>
+</body>
+</html>
